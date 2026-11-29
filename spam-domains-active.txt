@@ -1,5 +1,5 @@
 # Mastodon Spam Email Domains — Active Only
-# Generated from spam-domains.txt by validate.sh (2026-11-22)
+# Generated from spam-domains.txt by validate.sh (2026-11-29)
 #
 # Only domains with active DNS (A or MX record).
 # Full list (incl. inactive): ../lists/spam-domains.txt
@@ -12,8 +12,6 @@
 1200b.com
 24faw.com
 24hinbox.com
-25kmans.io.vn
-25kmembers.io.vn
 25kselll.io.vn
 2mail.co
 7novels.com
@@ -25,6 +23,7 @@ abaot.com
 abatido.com
 acedby.com
 advarm.com
+adv-dep-eng.jo3.org
 aerionx25k.io.vn
 agaseo.com
 agenra.com
@@ -57,7 +56,6 @@ angewy.com
 ankniwn.com
 anlocc.com
 anomgo.com
-anversa.com.co
 anypng.com
 aozoratech.site
 apedesigns.linkpc.net
@@ -148,6 +146,7 @@ clubemp.com
 cmailing.com
 cmhvzylmfc.com
 cnguopin.com
+codedrix.com
 coderdir.com
 codverts.com
 colimarl.com
@@ -345,6 +344,7 @@ hosliy.com
 hotboyckdhn55.shop
 hotboyckdh.shop
 hotrokh.com
+hta.2bd.net
 hta.publicvm.com
 httpsu.com
 hubopss.com
@@ -413,6 +413,7 @@ kloudis.com
 knilok.com
 kolinanok.it.com
 kpmn-design.org
+kreabaka.site
 krouter.net
 ksyhtc.com
 ktpingprox.id.vn
@@ -443,7 +444,6 @@ macho3.com
 magpit.com
 mailbox.in.ua
 mailmagnet.co
-mailpro.fun
 mailto.plus
 mailtowin.com
 mainmile.com
@@ -457,7 +457,9 @@ merotx.com
 merumart.com
 messibucu.click
 metajaya.biz.id
+midwestpride.org
 migonom.com
+minh2.idhmz.io.vn
 minitts.net
 miracle3.com
 misehub.com
@@ -481,6 +483,7 @@ mv6a.com
 mvpmedix.com
 mytempmail.org
 myweblaw.com
+my.wmail.biz.id
 nab4.com
 namestal.com
 nantmeur.com
@@ -491,6 +494,7 @@ navalcadets.com
 nbspace.us
 ncien.com
 nctime.com
+necolab-kyoto.com
 neroki.shop
 netfusionhub.surf
 netmon.ir
@@ -597,6 +601,7 @@ saovangtiles.site
 sasukiez.shop
 senvas.me
 sepole.com
+shagster.net
 shopempva11.com
 shopld.linkpc.net
 siessed.com
@@ -615,6 +620,7 @@ sportrid.com
 spotlightdiary.com
 stgodanang.com
 studio.jo3.org
+studio.publicvm.com
 sweatpopi.com
 sybilproxy.com
 syntheradynamics.site
@@ -667,6 +673,7 @@ voerpemww.click
 voryxen.com
 vsjdc7k.jejes.de
 vssyoutube.com
+vutrugay.org
 vv.throwaway.v6.navy
 wecanmakehit.win
 wnbaldwy.com
@@ -678,6 +685,7 @@ yogirt.com
 yomail.info
 yopmail.com
 yy.gamess.bot.cd
+zalesie.net.pl
 zenbada.com
 zolmiu.cfd
 zumaroll.com
