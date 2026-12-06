@@ -1,5 +1,5 @@
 # Mastodon Spam Email Domains — Active Only
-# Generated from spam-domains.txt by validate.sh (2026-11-29)
+# Generated from spam-domains.txt by validate.sh (2026-12-06)
 #
 # Only domains with active DNS (A or MX record).
 # Full list (incl. inactive): ../lists/spam-domains.txt
@@ -12,7 +12,6 @@
 1200b.com
 24faw.com
 24hinbox.com
-25kselll.io.vn
 2mail.co
 7novels.com
 8nzqulf.jejes.de
@@ -22,6 +21,7 @@ aa.throwaway.dns.army
 abaot.com
 abatido.com
 acedby.com
+adubadu.io.vn
 advarm.com
 adv-dep-eng.jo3.org
 aerionx25k.io.vn
@@ -35,6 +35,7 @@ aiclit.asia
 aidesigner.2bd.net
 aikunkun.com
 ainbz.com
+aisubstore.click
 aisupply.click
 aiwanlab.com
 aixind.com
@@ -50,6 +51,7 @@ alphatronic25k.io.vn
 amgens.com
 amiralty.com
 ampdial.com
+anajak.app
 ancewa.com
 andinews.com
 angewy.com
@@ -79,7 +81,7 @@ bahlill.cfd
 baizoto.shop
 balaket.com
 balincs.com
-banclonetiktok.com
+banana.linkpc.net
 bangdieukhien.net
 bankrau.com
 barakal.com
@@ -99,6 +101,7 @@ bitflirt.com
 bitoini.com
 bitonc.com
 blaxion.com
+blema.io.vn
 bomnet.net
 boom.publicvm.com
 bosakun.com
@@ -130,6 +133,7 @@ cexch.com
 cgbird.com
 chansd.com
 chauhuy.online
+chautuyen.click
 chautuyen.online
 checkccv.info
 chimpad.com
@@ -250,6 +254,7 @@ evoxury.com
 evusd.com
 exclussi.com
 exitbit.com
+eyee.eu.cc
 ezgiant.com
 fabaos.com
 fandoe.com
@@ -352,6 +357,7 @@ huongvemientrung.store
 hutathuww.org
 hutov.com
 hutudns.com
+huychau.online
 huynhlx.shop
 huytuyen.site
 i2m.email
@@ -481,7 +487,6 @@ muhaos.com
 mustaer.com
 mv6a.com
 mvpmedix.com
-mytempmail.org
 myweblaw.com
 my.wmail.biz.id
 nab4.com
@@ -561,8 +566,6 @@ pickmail.org
 pickmemail.com
 pizuhdev.work
 plowcreek.org
-pntvipveo45k.io.vn
-pnvipveo25k.io.vn
 poesd.com
 pofmagic.com
 polvexar.store
@@ -597,11 +600,9 @@ ruincoat.com
 rvseice.com
 s5hu9jv.jejes.de
 sad23321adja.cn
-saovangtiles.site
 sasukiez.shop
 senvas.me
 sepole.com
-shagster.net
 shopempva11.com
 shopld.linkpc.net
 siessed.com
@@ -618,6 +619,7 @@ spaiauto.com
 spiedemtion.store
 sportrid.com
 spotlightdiary.com
+starcheck.in
 stgodanang.com
 studio.jo3.org
 studio.publicvm.com
@@ -632,9 +634,9 @@ tasteofriver.com
 tech2grow.io.vn
 tembusselalu.biz.id
 temp.skymeshdynamics.com
-thaitudang.xyz
 thanhnhontienbao.com
 therussellgroupnevada.com
+thor.my.id
 thuongxg.com
 tidylifehub.com
 tiksofi.uk
@@ -655,7 +657,6 @@ tt.throwaway.v6.army
 tuyenchau.click
 tuyenchau.online
 tuyenhuy.site
-ultraz1.io.vn
 unik.it.com
 usrl71x.camdvr.org
 vaband.com
