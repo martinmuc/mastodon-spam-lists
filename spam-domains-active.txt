@@ -1,5 +1,5 @@
 # Mastodon Spam Email Domains — Active Only
-# Generated from spam-domains.txt by validate.sh (2026-12-06)
+# Generated from spam-domains.txt by validate.sh (2026-12-13)
 #
 # Only domains with active DNS (A or MX record).
 # Full list (incl. inactive): ../lists/spam-domains.txt
@@ -31,6 +31,7 @@ agiuse.com
 agmbowie.com
 ai46boh.jejes.de
 aiaccount.click
+aiapes.publicvm.com
 aiclit.asia
 aidesigner.2bd.net
 aikunkun.com
@@ -51,7 +52,6 @@ alphatronic25k.io.vn
 amgens.com
 amiralty.com
 ampdial.com
-anajak.app
 ancewa.com
 andinews.com
 angewy.com
@@ -71,11 +71,11 @@ asaption.com
 asia-hq.jo3.org
 asurad.com
 atebin.com
+atomicmail.io
 attendness.com
 auslank.com
 avulos.com
 awgarstone.com
-axionintellex.shop
 badfist.com
 bahlill.cfd
 baizoto.shop
@@ -134,6 +134,7 @@ cgbird.com
 chansd.com
 chauhuy.online
 chautuyen.click
+chautuyen.io.vn
 chautuyen.online
 checkccv.info
 chimpad.com
@@ -180,7 +181,6 @@ dash.dino.icu
 datehype.com
 datingel.com
 datingso.com
-datprovn.io.vn
 daupload.com
 dautubds.io.vn
 dawhe.com
@@ -276,7 +276,6 @@ flemist.com
 flownue.com
 fogdiver.com
 forcrack.com
-forge45k.io.vn
 foxroids.com
 fpt-student-support.store
 fpxnet.com
@@ -299,6 +298,7 @@ getgptcode.com
 gholar.com
 gianes.com
 gitated.com
+glaviu.icu
 go2farm.io.vn
 godaddybd.com
 gopicta.com
@@ -312,6 +312,7 @@ graphicenda.site
 graphiclean.site
 graphiclean.tokyo
 graphiclens.site
+graphiclever.site
 graphicmen.site
 greenvin.io.vn
 gta5hx.com
@@ -389,6 +390,7 @@ jasonpost.site
 jiangmen.icu
 jio1.com
 jlpevents.co.uk
+joharlaw.com
 jomspar.com
 jonira.sbs
 jrhmail.com
@@ -396,7 +398,6 @@ jrvps.com
 jsncos.com
 juhxs.com
 k12.betaxx.us
-k39shop.store
 k4money.com
 kanlangld.shop
 kaoing.com
@@ -480,6 +481,7 @@ mokook.com
 monglung.space
 moondyal.com
 morxin.com
+motion.jo3.org
 movfull.com
 mowline.com
 mucate.com
@@ -487,6 +489,7 @@ muhaos.com
 mustaer.com
 mv6a.com
 mvpmedix.com
+mytempmail.org
 myweblaw.com
 my.wmail.biz.id
 nab4.com
@@ -529,6 +532,7 @@ nubotel.com
 nucato.com
 numberth.com
 numllery.com
+nxirad.online
 nyspring.com
 occept.com
 ofacer.com
@@ -543,7 +547,6 @@ onmailflare.com
 openmail.pro
 operades.com
 opposir.com
-orbit25k.io.vn
 oremal.com
 osifixtech.com.mx
 ostahie.com
@@ -555,6 +558,7 @@ p51faxk34m.zohobillings.com
 pacfut.com
 paratrabajar.xyz
 pariag.com
+parisdaily.fr
 paxnw.com
 pazuric.com
 pbhak.dev
@@ -629,11 +633,9 @@ syntheradynamics.site
 taikhoankiro.pro
 taischaves.com
 talkup.sbs
-tamttts.com
 tasteofriver.com
 tech2grow.io.vn
 tembusselalu.biz.id
-temp.skymeshdynamics.com
 thanhnhontienbao.com
 therussellgroupnevada.com
 thor.my.id
@@ -641,6 +643,7 @@ thuongxg.com
 tidylifehub.com
 tiksofi.uk
 tilontad.com
+tilumo.cfd
 tilvex.click
 titangamezz.com
 tmail.lt
@@ -682,6 +685,7 @@ work.gd
 wuoting.com
 xcucngon.site
 xx.ados.bbroot.com
+yenphandinhe.com
 yogirt.com
 yomail.info
 yopmail.com
