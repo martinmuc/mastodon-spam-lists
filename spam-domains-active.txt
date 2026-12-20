@@ -1,5 +1,5 @@
 # Mastodon Spam Email Domains — Active Only
-# Generated from spam-domains.txt by validate.sh (2026-12-13)
+# Generated from spam-domains.txt by validate.sh (2026-12-20)
 #
 # Only domains with active DNS (A or MX record).
 # Full list (incl. inactive): ../lists/spam-domains.txt
@@ -24,7 +24,6 @@ acedby.com
 adubadu.io.vn
 advarm.com
 adv-dep-eng.jo3.org
-aerionx25k.io.vn
 agaseo.com
 agenra.com
 agiuse.com
@@ -36,6 +35,7 @@ aiclit.asia
 aidesigner.2bd.net
 aikunkun.com
 ainbz.com
+aisubpro.click
 aisubstore.click
 aisupply.click
 aiwanlab.com
@@ -48,7 +48,6 @@ alibto.com
 alientex.com
 allfreemail.net
 allwebemails.com
-alphatronic25k.io.vn
 amgens.com
 amiralty.com
 ampdial.com
@@ -73,9 +72,11 @@ asurad.com
 atebin.com
 atomicmail.io
 attendness.com
+aureliandata.space
 auslank.com
 avulos.com
 awgarstone.com
+axionintellex.shop
 badfist.com
 bahlill.cfd
 baizoto.shop
@@ -89,6 +90,7 @@ barodis.com
 bauscn.com
 bawsny.com
 baxidy.com
+bbmailku.com
 bdnets.com
 benznoi.com
 besenica.com
@@ -132,11 +134,14 @@ cerisun.com
 cexch.com
 cgbird.com
 chansd.com
+chauhuy.click
+chauhuy.io.vn
 chauhuy.online
 chautuyen.click
 chautuyen.io.vn
 chautuyen.online
 checkccv.info
+chilloliandfii.space
 chimpad.com
 chitthi.in
 choichay.com
@@ -176,6 +181,7 @@ cyberionexus.shop
 czilou.com
 d3gf.de
 dabeixin.com
+dailynove.com
 dailynutria.com
 dash.dino.icu
 datehype.com
@@ -273,6 +279,7 @@ fintehs.com
 fixwap.com
 flektel.com
 flemist.com
+flowconnect.beer
 flownue.com
 fogdiver.com
 forcrack.com
@@ -294,7 +301,7 @@ gashoainam.io.vn
 gavrom.com
 generator.email
 get2israel.com
-getgptcode.com
+getotp.fun
 gholar.com
 gianes.com
 gitated.com
@@ -390,7 +397,6 @@ jasonpost.site
 jiangmen.icu
 jio1.com
 jlpevents.co.uk
-joharlaw.com
 jomspar.com
 jonira.sbs
 jrhmail.com
@@ -440,6 +446,7 @@ libinit.com
 limtu.com
 lineacr.com
 linxues.com
+liopsacac.shop
 liveforms.org
 ll.throwaway.v6.navy
 lnwtt.com
@@ -466,12 +473,14 @@ messibucu.click
 metajaya.biz.id
 midwestpride.org
 migonom.com
+mikesaintlouis.com
 minh2.idhmz.io.vn
 minitts.net
 miracle3.com
 misehub.com
 missionbulldogs.org
 mitico.org
+mkvesta.io.vn
 mkzaso.com
 mobilesm.com
 modirosa.com
@@ -508,6 +517,7 @@ netfusionhub.surf
 netmon.ir
 netoiu.com
 nexafilm.com
+nexarshop.store
 nexorabio.pro.vn
 nexosphere.lifestyle
 nexxterp.com
@@ -547,6 +557,7 @@ onmailflare.com
 openmail.pro
 operades.com
 opposir.com
+orbixacoa.com
 oremal.com
 osifixtech.com.mx
 ostahie.com
@@ -607,12 +618,13 @@ sad23321adja.cn
 sasukiez.shop
 senvas.me
 sepole.com
+sewink.my.id
 shopempva11.com
 shopld.linkpc.net
 siessed.com
 simoka.sbs
 sisterment.com
-skyforte25k.io.vn
+skingkong.com
 smkanba.com
 snowlash.com
 socialist.sbs
@@ -664,7 +676,6 @@ unik.it.com
 usrl71x.camdvr.org
 vaband.com
 vectorbrasil.app
-veomatrix25k.io.vn
 vextora.click
 viettravel.io.vn
 viicard.com
