@@ -1,0 +1,23 @@
+# Mastodon Spam Instances
+# Curated by troet.cafe & muenchen.social (since 2026-12)
+#
+# Fediverse servers run only to send spam. These are NOT email domains:
+# use them for domain blocks (federation), not for sign-up checks.
+#
+# Format: one domain per line, comments with #
+# Sorted: alphabetically within each group
+
+# "Chloe" DM wave, 2026-12-26: mass DMs with the same Telegram link.
+# All on 144.91.126.201 (Contabo), closed registrations, one "chloe" account each.
+# These four sent DMs to troet.cafe and muenchen.social:
+closertome.xyz
+comesayhi.xyz
+dewdrophub.website
+slideintomy.space
+# Same operator and setup, no DMs seen yet:
+fedispace.xyz
+hloworld.site
+honeyhub.online
+lumacreative.space
+opentoot.site
+socialcorner.site

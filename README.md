@@ -12,6 +12,7 @@ Kuratierte Listen von E-Mail-Domains und IP-Ranges, die wiederholt für Spam-Reg
 | `spam-domains-active.txt` | Active domains only (generated) | 700 |
 | `spam-ips.txt` | IP ranges (CIDR) | 75 |
 | `spam-mx-servers.txt` | Mail servers behind spam domains | 12 |
+| `spam-instances.txt` | Fediverse servers run only for spam (for domain blocks) | 10 |
 | `domain-status.md` | DNS status report (generated) | — |
 
 ## Context / Kontext
@@ -23,6 +24,10 @@ The IP ranges in `spam-ips.txt` belong to hosting providers, VPN services, and T
 **Key finding:** Many spam domains share the same MX servers (e.g. `mail.wabblywabble.com`, `mail.wallywatts.com`, `tinyhost.shop`). This means a small number of operators run most of the spam email infrastructure. See `spam-mx-servers.txt` for all known spam MX servers — useful for detecting new spam domains before they appear on any blocklist.
 
 **Wichtiger Fund:** Viele Spam-Domains nutzen dieselben MX-Server (z.B. `mail.wabblywabble.com`, `mail.wallywatts.com`, `tinyhost.shop`). Das bedeutet: wenige Betreiber stecken hinter dem Großteil der Spam-Mail-Infrastruktur. Siehe `spam-mx-servers.txt` für alle bekannten Spam-MX-Server — nützlich um neue Spam-Domains zu erkennen bevor sie auf einer Blockliste stehen.
+
+The servers in `spam-instances.txt` are not email domains. They are Fediverse instances set up only to send spam, for example mass DMs. Use them for domain blocks, not for sign-up checks.
+
+Die Server in `spam-instances.txt` sind keine E-Mail-Domains, sondern Fediverse-Instanzen, die nur zum Spam-Versand betrieben werden, zum Beispiel für Massen-DMs. Sie gehören in die Domain-Sperren, nicht in die Prüfung von Registrierungen.
 
 ## Origin / Herkunft
 
